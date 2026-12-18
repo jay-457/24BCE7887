@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f2f2f2;
+}
+
+.login-card {
+  width: 340px;
+  padding: 30px 28px;
+  border-radius: 12px;
+  border: 3px solid transparent;
+  /* gradient border */
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(90deg, #22d3ee, #c13cff, #ff2bff) border-box;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+.input-group {
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 6px;
+}
+
+.input-box i {
+  color: #888;
+  margin-right: 8px;
+  font-size: 14px;
+}
+
+.input-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  padding: 4px 0;
+}
+
+.input-box input::placeholder {
+  color: #aaa;
+}
+
+.forgot {
+  text-align: right;
+  font-size: 11px;
+  margin-bottom: 20px;
+}
+
+.forgot a {
+  color: #777;
+  text-decoration: none;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  background: linear-gradient(90deg, #22d3ee, #ff2bff);
+  transition: opacity 0.3s;
+}
+
+.login-btn:hover {
+  opacity: 0.9;
+}
+
+.or-text {
+  text-align: center;
+  font-size: 11px;
+  color: #666;
+  margin: 22px 0 12px;
+}
+
+.or-text.bottom {
+  margin-top: 40px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.social-icons a {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.facebook { background: #3b5998; }
+.twitter  { background: #1da1f2; }
+.google   { background: #ea4335; }
+
+.signup {
+  display: block;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: #333;
+  text-decoration: none;
+}

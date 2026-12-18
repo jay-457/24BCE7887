@@ -1,53 +1,114 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My First Webpage</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="form-container">
+    <div class="form-header">Create Account</div>
 
-    <!-- Main Heading -->
-    <h1>My First Webpage</h1>
+    <form action="#" method="post" enctype="multipart/form-data">
+      <div class="form-body">
 
-    <!-- Paragraph describing yourself (3-4 lines) -->
-    <p>
-        Hello! My name is Alex, and I am a passionate student currently learning the fundamentals of web development. <br>
-        I enjoy working with computers, solving logical puzzles, and learning how the internet works behind the scenes. <br>
-        My goal for this semester is to master HTML, CSS, and JavaScript so I can build my own portfolio website from scratch. <br>
-        When I am not studying or coding, I love spending time outdoors with my friends and family.
-    </p>
+        <!-- Names -->
+        <div class="row">
+          <div class="field">
+            <label for="fname">First name *</label>
+            <input type="text" id="fname" placeholder="enter your first name" required>
+          </div>
+          <div class="field">
+            <label for="lname">Last name</label>
+            <input type="text" id="lname" placeholder="enter your last name">
+          </div>
+        </div>
 
-    <!-- An online image -->
-    <img src="https://picsum.photos/400/250" alt="A random scenic placeholder image">
+        <!-- Email -->
+        <div class="field full">
+          <label for="email">Email *</label>
+          <input type="email" id="email" placeholder="enter your email" required>
+        </div>
 
-    <!-- Horizontal line between sections -->
-    <hr>
+        <!-- Passwords -->
+        <div class="row">
+          <div class="field">
+            <label for="password">Password *</label>
+            <input type="password" id="password" placeholder="enter your password" required>
+          </div>
+          <div class="field">
+            <label for="cpassword">Confirm Password *</label>
+            <input type="password" id="cpassword" placeholder="enter your password again" required>
+          </div>
+        </div>
 
-    <!-- Ordered list of 3 favourite subjects -->
-    <h2>My Favourite Subjects</h2>
-    <ol>
-        <li>Web Development</li>
-        <li>Computer Science</li>
-        <li>Mathematics</li>
-    </ol>
+        <!-- Gender & Hobbies -->
+        <div class="row">
+          <div class="field">
+            <label>Gender:</label>
+            <div class="options">
+              <label class="inline"><input type="radio" name="gender" value="male"> Male</label>
+              <label class="inline"><input type="radio" name="gender" value="female"> Female</label>
+            </div>
+          </div>
+          <div class="field">
+            <label>Hobbies</label>
+            <div class="options">
+              <label class="inline"><input type="checkbox" name="hobby" value="music"> Music</label>
+              <label class="inline"><input type="checkbox" name="hobby" value="sports"> Sports</label>
+              <label class="inline"><input type="checkbox" name="hobby" value="travel"> Travel</label>
+              <label class="inline"><input type="checkbox" name="hobby" value="movies"> Movies</label>
+            </div>
+          </div>
+        </div>
 
-    <!-- Horizontal line between sections -->
-    <hr>
+        <!-- Source of Income & Income slider -->
+        <div class="row">
+          <div class="field">
+            <label for="source">Source of Income</label>
+            <select id="source">
+              <option value="employed" selected>Employed</option>
+              <option value="self">Self-employed</option>
+              <option value="business">Business</option>
+              <option value="student">Student</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="income">Income</label>
+            <div class="slider-wrap">
+              <input type="range" id="income" min="0" max="100" value="20"
+                     oninput="document.getElementById('incomeVal').textContent = this.value + 'K'">
+              <span class="badge" id="incomeVal">20K</span>
+            </div>
+          </div>
+        </div>
 
-    <!-- Unordered list of 3 hobbies -->
-    <h2>My Hobbies</h2>
-    <ul>
-        <li>Playing Video Games</li>
-        <li>Photography</li>
-        <li>Reading Sci-Fi Books</li>
-    </ul>
+        <!-- Profile picture & Age -->
+        <div class="row">
+          <div class="field">
+            <label for="picture">Upload Profile Picture</label>
+            <input type="file" id="picture" accept="image/*">
+          </div>
+          <div class="field">
+            <label for="age">Age</label>
+            <input type="number" id="age" min="18" max="100" value="18">
+          </div>
+        </div>
 
-    <!-- Horizontal line between sections -->
-    <hr>
+        <!-- Bio -->
+        <div class="field full">
+          <label for="bio">Bio</label>
+          <textarea id="bio" rows="5"></textarea>
+        </div>
 
-    <!-- Hyperlink that opens Google in a new tab -->
-    <p>
-        <a href="https://www.google.com" target="_blank">Visit Google</a>
-    </p>
+      </div>
 
+      <div class="form-footer">
+        <button type="submit" class="create-btn">Create</button>
+      </div>
+    </form>
+  </div>
 </body>
 </html>
